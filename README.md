@@ -1,3 +1,105 @@
+🌡️ Sensor Monitor – Temperature & Humidity Monitoring System
+
+📌 Project Overview
+
+The Sensor Monitor is a simulated IoT project developed using an ESP32-S2 microcontroller and a DHT22 temperature and humidity sensor in Wokwi.
+
+The project monitors temperature and humidity readings and displays the environmental condition based on programmed sensor logic.
+
+🎯 Project Objectives
+
+- Monitor temperature using the DHT22 sensor.
+- Measure relative humidity.
+- Process sensor readings using ESP32-S2.
+- Identify environmental conditions.
+- Display sensor readings and condition messages.
+
+🛠️ Components Used
+
+- ESP32-S2 Development Board
+- DHT22 Temperature and Humidity Sensor
+- Wokwi Online Simulator
+- Arduino IDE-compatible code
+- DHT Sensor Library
+
+💻 Software and Technologies
+
+- C++ / Arduino Programming
+- ESP32-S2
+- Wokwi Simulator
+- WiFi Library
+- WebServer Library
+- DHT Library
+
+⚙️ Working Principle
+
+1. The DHT22 sensor measures temperature and humidity.
+2. The ESP32-S2 receives sensor readings.
+3. The program checks whether readings are valid.
+4. The sensor logic evaluates temperature and humidity.
+5. The system displays readings and environmental conditions.
+
+📊 Sensor Logic
+
+The program uses the following visible conditions:
+
+Condition| Sensor Logic
+Cool / Cold| Temperature below 15°C
+Pleasant / Clear| Temperature up to 26°C and humidity up to 60%
+Hot| Temperature above 32°C
+Humid| Humidity above 70%
+Warm| Other valid readings
+
+The conditions are evaluated in the order written in the program.
+
+🧪 Simulation Example
+
+Example output from the Wokwi simulation:
+
+- Temperature: 24.0°C
+- Humidity: 40.0%
+- Condition: Pleasant / Clear
+
+🧰 Testing and Validation
+
+The project can be tested using different simulated temperature and humidity values.
+
+Testing should include:
+
+- Normal temperature and humidity.
+- Low temperature.
+- High temperature.
+- High humidity.
+- Invalid sensor readings.
+- Boundary values.
+
+Actual test results should be recorded before marking the tests as passed.
+
+📚 Project Tasks
+
+- Task 3: Test Sensor Logic
+- Task 4: Document Prototype
+
+🚀 Simulation Platform
+
+This project was developed and simulated using Wokwi.
+
+Wokwi Project Link: [Add your public Wokwi project link here]
+
+⚠️ Limitations
+
+- This project uses a simulated sensor.
+- Real-world sensor accuracy has not been verified.
+- Physical hardware testing is not included in the current evidence.
+- Sensor thresholds may require adjustment for practical applications.
+
+👨‍💻 Author
+
+Created as part of the SWYNEX Internship Project.
+
+📄 License
+
+Use only project materials and inputs that you own or are licensed to use.
 # dht22sensor
 my project
 #include <WiFi.h>
